@@ -1,0 +1,10 @@
+name: ara5742
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Community Museums Chronicler — community museums chronicler with timeline, milestones, notes and retrospective (ARA 5742, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5742:
+    main: src/main.cr
