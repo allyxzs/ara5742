@@ -1,0 +1,33 @@
+{
+ "n": 5742,
+ "name": "Community Museums Chronicler",
+ "function": "community museums chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#ff79c6",
+ "layout": "tree",
+ "port": 57420,
+ "defaults": [
+  40.0,
+  10.0,
+  3.0,
+  9.0
+ ],
+ "result": [
+  30.0,
+  3.33,
+  37.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (community museum exhibits)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M18 42 L60 20 L102 42 M24 42 v8 h72 v-8 M32 58 v34 M52 58 v34 M68 58 v34 M88 58 v34 M22 100 h76\" fill=\"none\" stroke=\"#ff79c6\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"34\" r=\"5\" fill=\"#ff79c6\"/></svg>"
+}
